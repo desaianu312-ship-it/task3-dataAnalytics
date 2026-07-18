@@ -144,7 +144,8 @@ Web-Traffic-Analytics/
 
 ### Dashboard
 
-> *(Add your dashboard screenshot here after uploading it to the `screenshots` folder.)*
+> <img width="222" height="666" alt="dashboard png" src="https://github.com/user-attachments/assets/a34811d8-8f3d-49f4-a52d-d6d9e602faf6" />
+
 
 ### Sample Charts
 
@@ -166,7 +167,6 @@ Data Analytics Intern | VirtualWorks Labs
 
 GitHub: https://github.com/desaianu312-ship-it
 
-LinkedIn: *(Add your LinkedIn profile URL here)*
 
 ---
 
